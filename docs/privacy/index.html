@@ -1,0 +1,11 @@
+<!doctype html><html lang="en-US"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>XScreen · Privacy Policy</title>
+<script>
+const requested=new URLSearchParams(location.search).get("lang")
+const locale=(navigator.language||"en").toLowerCase()
+const lang=requested || (locale.startsWith("zh")?"zh-Hant":locale.split("-")[0])
+if (["ja","ko","zh-Hant","en-US"].includes(lang) && lang!==document.documentElement.lang && (requested || location.pathname.endsWith("/"))) location.replace((lang==="en-US"?"./":lang+".html")+"?lang="+lang)
+</script>
+<link rel="stylesheet" href="/xscreen/site.css">
+<header><strong>XScreen</strong><nav><a href="/xscreen/?lang=en-US">Home</a><a href="/xscreen/support/?lang=en-US">Support</a><a href="/xscreen/privacy/?lang=en-US">Privacy Policy</a></nav></header>
+<aside><a lang="en-US" href="./?lang=en-US">English</a><a lang="ja" href="ja.html?lang=ja">日本語</a><a lang="ko" href="ko.html?lang=ko">한국어</a><a lang="zh-Hant" href="zh-Hant.html?lang=zh-Hant">繁體中文</a></aside><main class="p2"><h1>Privacy Policy</h1><p>Fuzhou Yunlian Changxiang Software Technology Co., Ltd. · Last updated December 29, 2026</p><h2>What the Mac controller sends</h2><p>Pairing shares your computer name with the chosen host. Paste reads pairing information from the clipboard. During an encrypted session the controller receives shared images and optional sound, and sends keyboard, pointer and text input. Microphone audio is sent only when enabled and authorized. You can mute or disconnect at any time.</p><h2>Storage and deletion</h2><p>Pairing credentials are stored in the local Keychain. Remove saved devices on the connection screen and revoke access on the host. Preferences and performance diagnostics stay on your Mac. We do not receive session content on our servers, sell personal information or track you for advertising.</p><h2>Support and this site</h2><p>We use messages and attachments you email us to handle your request and retain them only as needed for support or legal obligations. Email us to request access, correction or deletion. GitHub Pages hosts this site and may process IP addresses for security.</p></main>
+<footer><a href="mailto:chenai@skyingidea.com">chenai@skyingidea.com</a><small>© 2026 Fuzhou Yunlian Changxiang Software Technology Co., Ltd.</small></footer></html>

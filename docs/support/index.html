@@ -1,0 +1,11 @@
+<!doctype html><html lang="en-US"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>XScreen · Support</title>
+<script>
+const requested=new URLSearchParams(location.search).get("lang")
+const locale=(navigator.language||"en").toLowerCase()
+const lang=requested || (locale.startsWith("zh")?"zh-Hant":locale.split("-")[0])
+if (["ja","ko","zh-Hant","en-US"].includes(lang) && lang!==document.documentElement.lang && (requested || location.pathname.endsWith("/"))) location.replace((lang==="en-US"?"./":lang+".html")+"?lang="+lang)
+</script>
+<link rel="stylesheet" href="/xscreen/site.css">
+<header><strong>XScreen</strong><nav><a href="/xscreen/?lang=en-US">Home</a><a href="/xscreen/support/?lang=en-US">Support</a><a href="/xscreen/privacy/?lang=en-US">Privacy Policy</a></nav></header>
+<aside><a lang="en-US" href="./?lang=en-US">English</a><a lang="ja" href="ja.html?lang=ja">日本語</a><a lang="ko" href="ko.html?lang=ko">한국어</a><a lang="zh-Hant" href="zh-Hant.html?lang=zh-Hant">繁體中文</a></aside><main class="p1"><h1>Support</h1><a class="cta" href="https://github.com/friendlove/xscreen/releases/download/v0.1.0-20261217/XScreen-Mac-0.1.0-20261217-universal-signed.zip">Download Mac host ↓</a><p class="meta">Install the host on the Mac you want to control. This preview release supports Apple silicon and Intel Macs running macOS 13 or later.</p><h2>Pair two Macs</h2><p>Connect both Macs to the same local network. Open XScreen on the host and allow screen recording and accessibility. Choose Add Device, select the apps or desktop to share, then paste the new invitation into the controller.</p><h2>If the connection fails</h2><p>Keep the host awake. Check local network permission on both devices. Generate a new invitation if the previous one was used or expired. If you see the screen but cannot click, check Accessibility and app access on the host.</p><h2>Contact support</h2><p>Include the macOS and XScreen versions and steps to reproduce the issue. Remove private information from screenshots. Never send passwords or pairing codes.</p></main>
+<footer><a href="mailto:chenai@skyingidea.com">chenai@skyingidea.com</a><small>© 2026 Fuzhou Yunlian Changxiang Software Technology Co., Ltd.</small></footer></html>

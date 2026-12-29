@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>XScreen · 隱私權政策</title>
+<script>
+const requested=new URLSearchParams(location.search).get("lang")
+const locale=(navigator.language||"en").toLowerCase()
+const lang=requested || (locale.startsWith("zh")?"zh-Hant":locale.split("-")[0])
+if (["ja","ko","zh-Hant","en-US"].includes(lang) && lang!==document.documentElement.lang && (requested || location.pathname.endsWith("/"))) location.replace((lang==="en-US"?"./":lang+".html")+"?lang="+lang)
+</script>
+<link rel="stylesheet" href="/xscreen/site.css">
+<header><strong>XScreen</strong><nav><a href="/xscreen/?lang=zh-Hant">首頁</a><a href="/xscreen/support/?lang=zh-Hant">技術支援</a><a href="/xscreen/privacy/?lang=zh-Hant">隱私權政策</a></nav></header>
+<aside><a lang="en-US" href="./?lang=en-US">English</a><a lang="ja" href="ja.html?lang=ja">日本語</a><a lang="ko" href="ko.html?lang=ko">한국어</a><a lang="zh-Hant" href="zh-Hant.html?lang=zh-Hant">繁體中文</a></aside><main class="p2"><h1>隱私權政策</h1><p>Fuzhou Yunlian Changxiang Software Technology Co., Ltd. · 最後更新於 2026 年 12 月 29 日</p><h2>Mac 控制端傳輸的資訊</h2><p>配對時，指定的主機會看到你的電腦名稱。按下貼上時，App 會從剪貼板讀取配對資訊。加密連線期間，控制端會接收共享畫面與選用的音訊，並傳送鍵盤、指標操作及輸入的文字。麥克風音訊僅在啟用並授權後傳送，可隨時靜音或中斷連線。</p><h2>儲存與刪除</h2><p>配對憑證儲存在本機鑰匙圈中。你可在連線畫面移除裝置，並在主機端撤銷授權。偏好設定和效能診斷保留在本機。我們的伺服器不會接收連線內容，也不會販售個人資料或為廣告追蹤你。</p><h2>客服與網站</h2><p>你寄來的電子郵件及附件僅用於處理問題，並只在客服或法令要求的必要期間保留。可來信要求查閱、更正或刪除。本站由 GitHub Pages 代管，可能基於安全目的處理 IP 位址。</p></main>
+<footer><a href="mailto:chenai@skyingidea.com">chenai@skyingidea.com</a><small>© 2026 Fuzhou Yunlian Changxiang Software Technology Co., Ltd.</small></footer></html>

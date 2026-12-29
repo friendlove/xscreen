@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>XScreen · 技術支援</title>
+<script>
+const requested=new URLSearchParams(location.search).get("lang")
+const locale=(navigator.language||"en").toLowerCase()
+const lang=requested || (locale.startsWith("zh")?"zh-Hant":locale.split("-")[0])
+if (["ja","ko","zh-Hant","en-US"].includes(lang) && lang!==document.documentElement.lang && (requested || location.pathname.endsWith("/"))) location.replace((lang==="en-US"?"./":lang+".html")+"?lang="+lang)
+</script>
+<link rel="stylesheet" href="/xscreen/site.css">
+<header><strong>XScreen</strong><nav><a href="/xscreen/?lang=zh-Hant">首頁</a><a href="/xscreen/support/?lang=zh-Hant">技術支援</a><a href="/xscreen/privacy/?lang=zh-Hant">隱私權政策</a></nav></header>
+<aside><a lang="en-US" href="./?lang=en-US">English</a><a lang="ja" href="ja.html?lang=ja">日本語</a><a lang="ko" href="ko.html?lang=ko">한국어</a><a lang="zh-Hant" href="zh-Hant.html?lang=zh-Hant">繁體中文</a></aside><main class="p1"><h1>技術支援</h1><a class="cta" href="https://github.com/friendlove/xscreen/releases/download/v0.1.0-20261217/XScreen-Mac-0.1.0-20261217-universal-signed.zip">下載 Mac 主機端 ↓</a><p class="meta">請在接受連線的 Mac 上安裝主機端。此預覽版支援 macOS 13 以上的 Apple 晶片及 Intel Mac。</p><h2>配對兩台 Mac</h2><p>將兩台 Mac 連上同一個區域網路。在主機端開啟 XScreen，允許螢幕錄製與輔助使用。加入裝置，選擇要共享的 App 或桌面，再將新產生的配對資訊貼到控制端。</p><h2>連線疑難排解</h2><p>確認主機已喚醒，並檢查兩台 Mac 的區域網路權限。配對碼已使用或過期時，請重新產生。如果看得到畫面卻無法點按，請檢查主機的輔助使用權限及授權的 App。</p><h2>聯絡技術支援</h2><p>請提供 macOS 與 XScreen 版本及重現問題的步驟。截圖請遮蔽個人資料，請勿提供密碼或配對碼。</p></main>
+<footer><a href="mailto:chenai@skyingidea.com">chenai@skyingidea.com</a><small>© 2026 Fuzhou Yunlian Changxiang Software Technology Co., Ltd.</small></footer></html>

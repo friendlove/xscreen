@@ -1,19 +1,19 @@
 # XScreen
 
-在 iPhone、iPad、Android 或 Apple Vision Pro 上查看和控制自己的 Mac，可切换整个桌面和单个应用窗口。
+在 Mac、iPhone、iPad、Android 或 Apple Vision Pro 上查看和控制自己的 Mac，可切换整个桌面和单个应用窗口。
 
-## 最新下载（2026-12-17）
+## 最新下载（2026-12-29）
 
 | 平台 | 下载与分发 | 系统要求 |
 | --- | --- | --- |
-| Mac | [Apple 芯片 / Intel 通用签名包](https://github.com/friendlove/xscreen/releases/download/v0.1.0-20261217/XScreen-Mac-0.1.0-20261217-universal-signed.zip) | macOS 13 及以上 |
-| Android | [Release APK](https://github.com/friendlove/xscreen/releases/download/v0.1.0-20261217/XScreen-Android-0.1.0-20261217-arm64-release.apk) | Android 8.0 及以上，ARM64 |
+| Mac | [Apple 芯片 / Intel 通用签名包](https://github.com/friendlove/xscreen/releases/download/v0.1.1-20261229/XScreen-Mac-0.1.1-20261229-universal-signed.zip) | macOS 13 及以上 |
+| Android | [Release APK](https://github.com/friendlove/xscreen/releases/download/v0.1.1-20261229/XScreen-Android-0.1.1-20261229-arm64-release.apk) | Android 8.0 及以上，ARM64 |
 | iPhone / iPad | [加入 TestFlight 测试](https://testflight.apple.com/join/RmXm9XqS) | iOS / iPadOS 18 及以上 |
 | Apple Vision Pro | TestFlight 内部测试，见下方说明 | visionOS 2 及以上 |
 
-[本次发布说明](https://github.com/friendlove/xscreen/releases/tag/v0.1.0-20261217) · [SHA-256 校验文件](https://github.com/friendlove/xscreen/releases/download/v0.1.0-20261217/SHA256SUMS.txt) · [查看所有版本](https://github.com/friendlove/xscreen/releases)
+[本次发布说明](https://github.com/friendlove/xscreen/releases/tag/v0.1.1-20261229) · [SHA-256 校验文件](https://github.com/friendlove/xscreen/releases/download/v0.1.1-20261229/SHA256SUMS.txt) · [查看所有版本](https://github.com/friendlove/xscreen/releases)
 
-Mac 和 Android 为 2026-12-17 从当前源码构建的安装包；iOS 和 visionOS 使用各自现有的 TestFlight 分发版本。
+Mac 和 Android 为 2026-12-29 从当前源码构建的安装包；iOS 和 visionOS 使用各自现有的 TestFlight 分发版本。
 
 ## Apple 平台测试
 
